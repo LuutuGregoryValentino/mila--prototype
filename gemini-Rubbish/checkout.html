@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MILA | Secure Checkout</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="top-nav">
+        <a href="index.html" class="logo">MILA</a>
+    </header>
+
+    <div class="checkout-container">
+        <div class="checkout-header">
+            <h2>Express Checkout</h2>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">Kampala Wrap Dress • UGX 85,000</p>
+        </div>
+
+        <form onsubmit="event.preventDefault(); alert('Order Placed!');">
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Mobile Number (For Payment/Delivery)</label>
+                <input type="tel" placeholder="07XX XXX XXX" required>
+            </div>
+
+            <div class="form-group">
+                <label>Delivery Area</label>
+                <select required>
+                    <option value="" disabled selected>Select your location...</option>
+                    <option>Kampala Central</option>
+                    <option>Ntinda / Kira</option>
+                    <option>Makindye</option>
+                    <option>Entebbe</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-primary full-width" style="margin-top: 20px;">Confirm & Pay UGX 85,000</button>
+            
+            <div style="text-align: center; margin-top: 20px;">
+                <p style="font-size: 0.85rem; color: var(--text-muted);">Need a specific time slot or gift packaging?</p>
+                <button type="button" class="btn-secondary full-width" style="margin-top: 10px; border: none; background: #eee;">Customize Order Options</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
